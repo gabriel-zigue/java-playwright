@@ -1,13 +1,13 @@
-package com.practice.exercises;
+package com.practice.tests;
 
-import com.practice.testng.TestNGBaseTest;
-import com.practice.pages.HomePage;
+import com.practice.base.BaseTest;
+import com.practice.pages.LoginPage;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test; 
 
 import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertThat;
 
-public class BasicTest extends TestNGBaseTest {
+public class LoginTest extends BaseTest {
 
     @BeforeMethod
     public void setup() {
@@ -15,11 +15,11 @@ public class BasicTest extends TestNGBaseTest {
     }
 
     @Test
-    public void DemoTest() {
+    public void standardUserCanLogIn() {
         
-        HomePage home = new HomePage(page);
+        LoginPage loginPage = new LoginPage(page);
 
-        home.login("standard_user", "secret_sauce");
+        loginPage.login("standard_user", "secret_sauce");
 
         assertThat(page).hasURL("/inventory.html");
     }

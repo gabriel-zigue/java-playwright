@@ -6,9 +6,9 @@ Maven + TestNG + Playwright, using the Page Object Model against https://www.sau
 ## Layout
 ```
 src/test/java/com/practice/
-├── testng/TestNGBaseTest.java  # browser/context/page lifecycle
-├── pages/                      # your Page Objects
-└── exercises/                  # your practice
+├── base/BaseTest.java          # browser/context/page lifecycle
+├── pages/                      # Page Objects: locators and actions
+└── tests/                      # tests: steps and assertions
 ```
 
 ## Run
@@ -33,4 +33,4 @@ The first run downloads the browsers automatically (~a few minutes).
 ## Saucedemo users (password: `secret_sauce`)
 `standard_user`, `locked_out_user`, `problem_user`, `performance_glitch_user`, `error_user`, `visual_user`
 
-Extend `TestNGBaseTest` for new tests.
+Extend `BaseTest` for new tests.

@@ -1,4 +1,4 @@
-package com.practice.testng;
+package com.practice.base;
 
 import com.microsoft.playwright.*;
 import org.testng.ITestResult;
@@ -18,7 +18,7 @@ import java.nio.file.Paths;
  *
  * alwaysRun = true makes setup run even when you filter by group (-Dgroups=smoke).
  */
-public abstract class TestNGBaseTest {
+public abstract class BaseTest {
 
     protected static final String BASE_URL = "https://www.saucedemo.com";
 
