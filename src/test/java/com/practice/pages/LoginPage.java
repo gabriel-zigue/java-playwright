@@ -24,10 +24,18 @@ public class LoginPage {
         return page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Login"));
     }
 
+    private Locator errorMessage() {
+        return page.locator("[data-test='error']");
+    }
+
     public void login(String username, String password) {
         usernameField().fill(username);
         passwordField().fill(password);
         loginButton().click();
+    }
+
+    public Locator getErrorMessage() {
+        return errorMessage();
     }
 
 }
